@@ -43,3 +43,6 @@ config/configuracion_local.json.*
 config/sqlserver.json
 config/sqlserver.json.*
 data/.backup_pre_fase2/
+
+#Grapho
+graphify-out
